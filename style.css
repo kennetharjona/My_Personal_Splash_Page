@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #1f1c2c, #928dab);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+#container {
+    margin-top: 100px;
+}
+
+#full-name {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.course-info {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+#about-me {
+    width: 60%;
+    margin: 0 auto 30px auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#social-links {
+    margin-top: 20px;
+}
+
+.social-btn {
+    text-decoration: none;
+    background-color: white;
+    color: #1f1c2c;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-btn:hover {
+    background-color: #ffcc00;
+    color: black;
+}
